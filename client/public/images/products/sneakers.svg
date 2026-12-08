@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </radialGradient>
+    <linearGradient id="sole" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D6B892"/>
+      <stop offset="100%" stop-color="#C29F74"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg3)"/>
+  <ellipse cx="410" cy="565" rx="260" ry="26" fill="#CBD5E1"/>
+  <path d="M165 485H645C655 485 660 525 638 538C605 552 215 552 175 540C155 532 155 495 165 485Z" fill="url(#sole)"/>
+  <path d="M175 485C170 420 190 345 225 320C250 345 290 365 340 355C385 345 415 305 445 315C485 330 555 405 632 430C652 438 656 468 645 485H175Z" fill="#FAF8F4" stroke="#E2E8F0" stroke-width="4"/>
+  <path d="M175 485C174 445 190 390 225 370L280 485H175Z" fill="#8FA895"/>
+  <path d="M510 400C555 418 605 430 638 442C646 456 646 474 640 485H535L510 400Z" fill="#8FA895"/>
+  <path d="M355 348L395 362M380 334L420 348M405 320L445 334" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round"/>
+</svg>
