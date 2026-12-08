@@ -3,22 +3,22 @@ import { ShieldCheck, Truck, RefreshCw } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="bg-slate-900 text-slate-300 mt-16">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
+    <footer className="bg-slate-950 text-slate-300 mt-20">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-14">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
           <div className="md:col-span-2">
-            <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-indigo-500 text-white flex items-center justify-center font-display font-extrabold">
+            <div className="flex items-center gap-3">
+              <div className="w-9 h-9 rounded-xl bg-indigo-500 text-white flex items-center justify-center font-display font-extrabold text-lg">
                 V
               </div>
-              <span className="font-display font-bold text-lg text-white">VerveGoods</span>
+              <span className="font-display font-bold text-xl text-white">VerveGoods</span>
             </div>
-            <p className="mt-3 text-sm text-slate-400 max-w-md leading-relaxed">
+            <p className="mt-4 text-sm text-slate-400 max-w-md leading-relaxed">
               Full-Stack E-Commerce Capstone Platform featuring curated modern tech, apparel, and
               living essentials with persistent MongoDB storage, JWT authentication, and sandbox
               checkout simulation.
             </p>
-            <div className="flex flex-wrap gap-4 mt-5 text-xs text-slate-400">
+            <div className="flex flex-wrap gap-5 mt-6 text-xs text-slate-400">
               <span className="inline-flex items-center gap-1.5">
                 <Truck className="w-4 h-4 text-indigo-400" /> Free shipping over ₹999
               </span>
@@ -32,8 +32,8 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-sm font-semibold text-white mb-3">Shop</h4>
-            <ul className="space-y-2 text-sm">
+            <h4 className="text-sm font-bold text-white mb-4">Departments</h4>
+            <ul className="space-y-2.5 text-sm">
               <li>
                 <Link to="/products" className="hover:text-white transition">
                   All Products
@@ -45,8 +45,8 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/categories/wearables" className="hover:text-white transition">
-                  Wearables
+                <Link to="/categories/bags-carry" className="hover:text-white transition">
+                  Bags &amp; Carry
                 </Link>
               </li>
               <li>
@@ -58,8 +58,8 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-sm font-semibold text-white mb-3">Account</h4>
-            <ul className="space-y-2 text-sm">
+            <h4 className="text-sm font-bold text-white mb-4">Account</h4>
+            <ul className="space-y-2.5 text-sm">
               <li>
                 <Link to="/orders" className="hover:text-white transition">
                   My Orders
@@ -84,7 +84,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+        <div className="pt-7 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
           <p>© {new Date().getFullYear()} VerveGoods Capstone Project. Built with MERN Stack.</p>
           <p>Demo mode: No real payment card details are collected.</p>
         </div>

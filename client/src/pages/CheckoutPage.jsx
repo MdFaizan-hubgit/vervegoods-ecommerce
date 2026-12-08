@@ -136,7 +136,7 @@ export default function CheckoutPage() {
   }
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-12">
       <div className="pb-6 border-b border-slate-200">
         <h1 className="text-2xl sm:text-3xl font-display font-bold text-slate-900">Checkout</h1>
         <p className="text-sm text-slate-500 mt-1">

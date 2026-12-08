@@ -149,7 +149,7 @@ export default function ProductDetailPage() {
   const images = product.images?.length ? product.images : ['/images/products/placeholder.svg'];
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-10 sm:py-14">
       {/* Breadcrumb */}
       <nav className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 mb-6 flex-wrap">
         <Link to="/" className="hover:text-slate-900">

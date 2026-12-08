@@ -102,19 +102,19 @@ const seedDatabase = async () => {
       name: 'Bags & Carry',
       slug: 'bags-carry',
       description: 'Weather-resistant commuter packs and modular travel gear.',
-      image: '/images/products/backpack.svg',
+      image: '/images/products/backpack.jpg',
     },
     {
       name: 'Home & Living',
       slug: 'home-living',
       description: 'Handcrafted ceramic brewers, architectural lighting, and decor.',
-      image: '/images/products/coffee-set.svg',
+      image: '/images/products/coffee-set.jpg',
     },
     {
       name: 'Apparel & Footwear',
       slug: 'apparel-footwear',
       description: 'Organic cotton layers and minimalist suede everyday footwear.',
-      image: '/images/products/sneakers.svg',
+      image: '/images/products/sneakers.jpg',
     },
   ]);
 
@@ -214,7 +214,7 @@ const seedDatabase = async () => {
       ],
       price: 4599,
       compareAtPrice: 5499,
-      images: ['/images/products/backpack.svg'],
+      images: ['/images/products/backpack.jpg'],
       categoryId: catMap['bags-carry'],
       stock: 12,
       variants: {
@@ -240,7 +240,7 @@ const seedDatabase = async () => {
       ],
       price: 2499,
       compareAtPrice: 2999,
-      images: ['/images/products/coffee-set.svg'],
+      images: ['/images/products/coffee-set.jpg'],
       categoryId: catMap['home-living'],
       stock: 30,
       variants: {
@@ -292,7 +292,7 @@ const seedDatabase = async () => {
       ],
       price: 4299,
       compareAtPrice: 5299,
-      images: ['/images/products/sneakers.svg'],
+      images: ['/images/products/sneakers.jpg'],
       categoryId: catMap['apparel-footwear'],
       stock: 20,
       variants: {
@@ -344,7 +344,7 @@ const seedDatabase = async () => {
       ],
       price: 2799,
       compareAtPrice: 3499,
-      images: ['/images/products/headphones.jpg'],
+      images: ['/images/products/desk-bundle.jpg'],
       categoryId: catMap['audio-tech'],
       stock: 0, // Out of stock item for stock-status & validation demos!
       variants: {
@@ -370,7 +370,7 @@ const seedDatabase = async () => {
       ],
       price: 1299,
       compareAtPrice: 1599,
-      images: ['/images/products/backpack.svg'],
+      images: ['/images/products/carry-pouch.jpg'],
       categoryId: catMap['bags-carry'],
       stock: 42,
       variants: {

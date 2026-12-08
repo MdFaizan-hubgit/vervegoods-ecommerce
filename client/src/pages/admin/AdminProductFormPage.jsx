@@ -8,11 +8,13 @@ const IMAGE_PRESETS = [
   { label: 'Headphones Studio', path: '/images/products/headphones.jpg' },
   { label: 'Mechanical Keyboard', path: '/images/products/keyboard.jpg' },
   { label: 'Smartwatch Studio', path: '/images/products/smartwatch.jpg' },
-  { label: 'Commuter Backpack', path: '/images/products/backpack.svg' },
-  { label: 'Pour-Over Coffee Set', path: '/images/products/coffee-set.svg' },
+  { label: 'Commuter Backpack', path: '/images/products/backpack.jpg' },
+  { label: 'Pour-Over Coffee Set', path: '/images/products/coffee-set.jpg' },
   { label: 'Desk Lamp', path: '/images/products/desk-lamp.jpg' },
-  { label: 'Suede Sneakers', path: '/images/products/sneakers.svg' },
+  { label: 'Suede Sneakers', path: '/images/products/sneakers.jpg' },
   { label: 'Cotton Overshirt', path: '/images/products/jacket.jpg' },
+  { label: 'Studio Desk Bundle', path: '/images/products/desk-bundle.jpg' },
+  { label: 'Modular Carry Pouch', path: '/images/products/carry-pouch.jpg' },
 ];
 
 export default function AdminProductFormPage() {
