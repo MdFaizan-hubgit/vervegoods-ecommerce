@@ -117,7 +117,7 @@ export default function AdminDashboardPage() {
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Order Status Breakdown */}
-        <div className="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
+        <div className="lg:col-span-5 min-w-0 bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
           <h2 className="text-sm font-bold text-slate-900">Orders by Status</h2>
           {ordersByStatus.length === 0 ? (
             <p className="text-xs text-slate-500">No orders placed yet.</p>
@@ -144,7 +144,7 @@ export default function AdminDashboardPage() {
         </div>
 
         {/* Low Stock Alerts */}
-        <div className="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
+        <div className="lg:col-span-7 min-w-0 bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
           <div className="flex items-center justify-between">
             <h2 className="text-sm font-bold text-slate-900 flex items-center gap-2">
               <AlertTriangle className="w-4 h-4 text-amber-500" /> Low Stock &amp; Out-of-Stock

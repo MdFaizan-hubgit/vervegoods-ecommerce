@@ -1,10 +1,13 @@
-export const formatCurrency = (amount = 0) =>
-  new Intl.NumberFormat('en-IN', {
+export const formatCurrency = (amount = 0) => {
+  const num = Number(amount || 0);
+  const hasDecimals = Math.round(num * 100) % 100 !== 0;
+  return new Intl.NumberFormat('en-IN', {
     style: 'currency',
     currency: 'INR',
+    minimumFractionDigits: hasDecimals ? 2 : 0,
     maximumFractionDigits: 2,
-    minimumFractionDigits: 0,
-  }).format(Number(amount || 0));
+  }).format(num);
+};
 
 export const formatDate = (isoDate) => {
   if (!isoDate) return '';
