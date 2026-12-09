@@ -16,5 +16,6 @@ server/logs/
 
 # Local database data / OS files
 .mongodb-data/
+.vercel/
 .DS_Store
 Thumbs.db
