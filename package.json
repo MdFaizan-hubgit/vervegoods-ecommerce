@@ -2,13 +2,24 @@
   "name": "vervegoods-ecommerce",
   "version": "1.0.0",
   "private": true,
-  "description": "VerveGoods Full-Stack E-Commerce Capstone Project (root convenience scripts)",
+  "description": "VerveGoods Full-Stack E-Commerce Capstone Project",
   "scripts": {
     "dev": "node start-dev.js",
     "server": "npm --prefix server run dev",
     "client": "npm --prefix client run dev",
     "seed": "npm --prefix server run seed",
     "test": "npm --prefix server test",
-    "build": "npm --prefix client run build"
+    "build": "npm --prefix client run build",
+    "vercel-build": "npm --prefix client install && npm --prefix client run build"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0"
   }
 }

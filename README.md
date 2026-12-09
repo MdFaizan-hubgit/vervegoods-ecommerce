@@ -197,7 +197,26 @@ npm test
 
 ---
 
-## 8. Demo Credentials (Seeded Accounts)
+## 8. Deploying Live on Vercel (Full-Stack Single Project)
+
+This repository includes `vercel.json` and `api/index.js` so both the React frontend (`client/`) and Express REST API (`server/`) deploy seamlessly on a single Vercel project:
+
+1. Create a free **MongoDB Atlas** cluster (M0), allow Network Access (`0.0.0.0/0` for Vercel serverless), and copy your connection string (`MONGODB_URI`).
+2. Seed your Atlas cluster once from your machine:
+   ```cmd
+   set MONGODB_URI=mongodb+srv://<user>:<password>@<cluster>.mongodb.net/vervegoods_ecommerce
+   node server/seed/seed.js
+   ```
+3. Import `MdFaizan-hubgit/vervegoods-ecommerce` on [Vercel](https://vercel.com) (leave Root Directory as `./`).
+4. Add these **Environment Variables** in Vercel Project Settings:
+   - `MONGODB_URI` = your MongoDB Atlas connection string
+   - `JWT_SECRET` = a long random secret string
+   - `JWT_EXPIRES_IN` = `7d`
+5. Click **Deploy** — Vercel serves the React SPA from `client/dist` and routes all `/api/*` requests to `api/index.js`.
+
+---
+
+## 9. Demo Credentials (Seeded Accounts)
 
 | Role | Email | Password |
 | :--- | :--- | :--- |
@@ -208,7 +227,7 @@ npm test
 
 ---
 
-## 9. Viva / End-to-End Walkthrough Script
+## 10. Viva / End-to-End Walkthrough Script
 
 1. **Admin Setup**: Sign in as Admin (`admin@vervegoods.com`), inspect `/admin` KPIs and low-stock alerts, then create or edit a product under `/admin/products`.
 2. **Customer Discovery**: Sign out or open an incognito window, browse `/products`, filter by category, price, and keyword search, then inspect a product page with variants and customer reviews.
